@@ -1,0 +1,50 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+div {
+  width: 600px;
+  height: 650px;
+  border: 1px solid;
+  border-radius: 20px;
+  box-shadow: 7px 5px lightgrey ;
+}
+
+h1 {
+  text-align: center;
+}
+
+p {
+  font-size: 30px;
+  margin-top: 20px;
+  margin-left: 10px;
+  font-weight: 900;
+}
+
+span {
+    font-size: x-large;
+  font-weight: 500;
+  color: rgb(107, 72, 26);
+}
+
+.diabls {
+  width: 598px;
+  height: 400px;
+  margin-top: 20px;
+}
