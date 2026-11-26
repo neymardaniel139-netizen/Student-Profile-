@@ -6,9 +6,10 @@
 
 body {
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
-  height: 100vh;
+  height: 250vh;
 }
 
 img {
@@ -23,7 +24,7 @@ div {
   height: 650px;
   border: 1px solid;
   border-radius: 20px;
-  box-shadow: 7px 5px lightgrey ;
+  box-shadow: 7px 5px lightgrey;
 }
 
 h1 {
@@ -38,12 +39,27 @@ p {
 }
 
 span {
-    font-size: x-large;
+  font-size: x-large;
   font-weight: 500;
   color: rgb(107, 72, 26);
 }
 
 .diabls {
+  width: 598px;
+  height: 400px;
+  margin-top: 20px;
+}
+
+.skills {
+  width: 600px;
+  height: 850px;
+  border: 1px solid;
+  margin-top: 30px;
+  box-shadow: 7px 5px lightgrey;
+  border-radius: 20px;
+}
+
+.dibs {
   width: 598px;
   height: 400px;
   margin-top: 20px;
